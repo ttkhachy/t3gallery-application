@@ -2,8 +2,8 @@
 
 ## TODO
 
-- [ ] Make it deploy (vercel)
-- [ ] Scaffold basic data with mock UI
+- [x] Make it deploy (vercel)
+- [ ] Scaffold basic UI with mock data
 - [ ] Set up database (postgreSQL)
 - [ ] Attach database to UI
 - [ ] Add authentication (with clerk)
